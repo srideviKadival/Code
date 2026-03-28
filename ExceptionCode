@@ -1,0 +1,14 @@
+package Exceptions;
+
+public class assertKeyword
+{
+
+	public static void main(String[] args) 
+	{
+      System.out.println("Test");
+      assert 9<2;
+      System.out.println("Test is Pass");
+
+	}
+
+}
